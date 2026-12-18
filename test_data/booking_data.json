@@ -1,0 +1,31 @@
+{
+    "valid_booking": {
+        "firstname": "Ponnarangan",
+        "lastname": "Automation",
+        "totalprice": 1500,
+        "depositpaid": true,
+        "bookingdates": {
+            "checkin": "2026-12-20",
+            "checkout": "2026-12-25"
+        },
+        "additionalneeds": "Breakfast"
+    },
+    "updated_booking": {
+        "firstname": "Ponnarangan",
+        "lastname": "Updated",
+        "totalprice": 2000,
+        "depositpaid": false,
+        "bookingdates": {
+            "checkin": "2026-12-20",
+            "checkout": "2026-12-28"
+        },
+        "additionalneeds": "Lunch"
+    },
+    "auth_payload" : {
+        "username": "admin",
+        "password": "password123"
+    },
+    "patch_payload": {
+        "lastname": "Updated"
+}
+}
