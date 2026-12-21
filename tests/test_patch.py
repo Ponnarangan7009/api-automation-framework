@@ -42,9 +42,7 @@ def test_patch_booking(api_client, booking_data):
     headers = {
     "Cookie": f"token={token}"
 }
-    patch_payload = {
-    "lastname": "Updated"
-}
+    patch_payload = booking_data['patch_payload']
     # actual patch request.
     patch_response = api_client.patch(
     f'/booking/{booking_id}',
